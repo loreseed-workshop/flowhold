@@ -70,7 +70,7 @@ format-links: false
     </div>
     <div>
       <h2>Tell us if it is fun</h2>
-      <p>Flowhold is a draft. Bots have played thousands of games, but simple bots cannot say whether they enjoyed it. After a game, <a href="https://github.com/zeruhur/flowhold/issues">open an issue</a> with the decks you used, who went first, who won, and how many turns it took.</p>
+      <p>Flowhold is a draft. Bots have played thousands of games, but simple bots cannot say whether they enjoyed it. After a game, <a href="https://github.com/loreseed-workshop/flowhold/issues">open an issue</a> with the decks you used, who went first, who won, and how many turns it took.</p>
     </div>
   </div>
 </section>

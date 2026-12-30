@@ -36,6 +36,6 @@ Compare the two cards above. Dragonfire and Breach have the same cost, the same 
 
 ## Make your own
 
-A flavor is one text file. [The file of Horde and Hold](https://github.com/zeruhur/flowhold/blob/main/data/horde-and-hold.json) shows how it works: for each card it has a name, an icon, and a line of flavor text. The [repository](https://github.com/zeruhur/flowhold#flavors) explains how to turn it into cards to print.
+A flavor is one text file. [The file of Horde and Hold](https://github.com/loreseed-workshop/flowhold/blob/main/data/horde-and-hold.json) shows how it works: for each card it has a name, an icon, and a line of flavor text. The [repository](https://github.com/loreseed-workshop/flowhold#flavors) explains how to turn it into cards to print.
 
 Flowhold uses the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. You can publish and sell your flavor if you credit the original and share yours under the same license.
