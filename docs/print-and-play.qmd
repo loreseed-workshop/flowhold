@@ -57,4 +57,4 @@ With the universal set, one player takes **Vanguard** with The Open Road and the
 
 ## Tell us how it went
 
-[Open an issue](https://github.com/zeruhur/flowhold/issues) with the decks you used, who went first, who won, and how many turns the game took. The most useful question right now: did anyone choose to keep Flow for the opponent's turn, and did it feel worthwhile?
+[Open an issue](https://github.com/loreseed-workshop/flowhold/issues) with the decks you used, who went first, who won, and how many turns the game took. The most useful question right now: did anyone choose to keep Flow for the opponent's turn, and did it feel worthwhile?

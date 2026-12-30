@@ -12,8 +12,8 @@ project:
 website:
   title: "Flowhold"
   description: "An open expandable card game engine to print and play at home"
-  site-url: "https://zeruhur.icu/flowhold/"
-  repo-url: "https://github.com/zeruhur/flowhold"
+  site-url: "https://loreseed.zotiquestgames.com/flowhold/"
+  repo-url: "https://github.com/loreseed-workshop/flowhold"
   repo-actions: [issue]
 
   navbar:
@@ -32,7 +32,7 @@ website:
         href: docs/flavors.qmd
     right:
       - icon: github
-        href: https://github.com/zeruhur/flowhold
+        href: https://github.com/loreseed-workshop/flowhold
         aria-label: "Flowhold on GitHub"
 
   favicon: docs/assets/logo.svg

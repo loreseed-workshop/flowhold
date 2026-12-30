@@ -4,7 +4,7 @@
 
 Flowhold is a modular card game engine for two players. The Core Engine has no setting. Community modules can add themes, factions, card types, and keywords, and cards from different modules can be played together. Everything is designed to be printed at home.
 
-Website: [zeruhur.icu/flowhold](https://zeruhur.icu/flowhold/)
+Website: [loreseed.zotiquestgames.com/flowhold](https://loreseed.zotiquestgames.com/flowhold/)
 
 This is a draft for playtesting. Core Engine v0.2, Set 0 v0.1.
 
@@ -16,7 +16,7 @@ This is a draft for playtesting. Core Engine v0.2, Set 0 v0.1.
 
 This is the universal set, with no setting. For goblins and dwarves, print the Horde and Hold flavor instead: [the cards](dist/Flowhold_Horde_and_Hold_Print_and_Play.pdf) and [the quick rules](dist/Flowhold_Horde_and_Hold_Quick_Rules_Pocketmod.pdf).
 
-The [print and play page](https://zeruhur.icu/flowhold/docs/print-and-play.html) explains how to fold the booklet and prepare the cards.
+The [print and play page](https://loreseed.zotiquestgames.com/flowhold/docs/print-and-play.html) explains how to fold the booklet and prepare the cards.
 
 ## Read it
 
